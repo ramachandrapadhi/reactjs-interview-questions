@@ -1,6 +1,5 @@
 # React Interview Questions & Answers
 
-
 ---
 
 **Note:** This repository is specific to ReactJS. Please check [Angular Interview Questions](https://github.com/ramachandrapadhi/angular-interview-questions) for core JavaScript questions.
@@ -6922,7 +6921,7 @@ Technically it is possible to write nested function components but it is not sug
      ```
      The > `console.log(count)` prints the **old value**, because the update hasn’t happened yet.
      
-     To see the updated state value, you can use `useEffect()` hook. It runs **after the component has re-rendered.**  By the time `useEffect` runs:
+     To see the updated state value, you can use `useEffect()` hook. It runs **after the component has re-rendered.**  By the time `useEffect` runs:
 
         *   The component has been updated.
         *   The **state contains the new value**.
